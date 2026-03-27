@@ -1,0 +1,41 @@
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-app.js";
+import { getAuth, GoogleAuthProvider ,signInWithPopup  } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-auth.js";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+const firebaseConfig = {
+  apiKey: "AIzaSyCZlx92HsewGvxQMRmFEH7aFlDz3fYZHW4",
+  authDomain: "luxe-mart-2d39a.firebaseapp.com",
+  projectId: "luxe-mart-2d39a",
+  storageBucket: "luxe-mart-2d39a.firebasestorage.app",
+  messagingSenderId: "423195420359",
+  appId: "1:423195420359:web:0b8bbc7e322e642d17c0e2"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const provider = new GoogleAuthProvider();
+auth.languageCode = 'english';
+const googlBtn = document.getElementById('googlebtn');
+
+googlBtn.addEventListener('click', (event) => {
+    event.preventDefault();
+signInWithPopup(auth, provider)
+  .then((result) => {
+    // This gives you a Google Access Token. You can use it to access the Google API.
+    const credential = GoogleAuthProvider.credentialFromResult(result);
+    // The signed-in user info.
+    const user = result.user;
+    // ...
+    window.location.href = "index.html";
+    // ...
+  }).catch((error) => {
+    // Handle Errors here.
+    const errorCode = error.code;
+    const errorMessage = error.message;
+    // ...
+  });
+});
