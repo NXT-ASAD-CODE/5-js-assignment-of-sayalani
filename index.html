@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUXE MART — Premium Collection</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="my-own-library.css">
+</head>
+
+<body>
+
+<!-- LOADING -->
+<div id="loading-screen">
+  <div class="loading-logo">LUXE MART</div>
+  <div class="loading-bar"></div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+
+<div id="avatar" class="avatar"></div>
+
+<!-- HOME -->
+<div class="page active" id="page-home">
+  <nav>
+    <div class="nav-logo">LUXE MART</div>
+    <div class="nav-links">
+      <a>Collection</a>
+      <a>Tech</a>
+      <a>Daily</a>
+      <a>Fitness</a>
+      <a>Trending</a>
+    </div>
+    <div class="nav-right">
+      <div id="nav-user-area">
+        <button class="auth-btn"><a class="text-decoration-none color-white" href="sign.html">Sign Up</a></button>
+      </div>
+      <button class="cart-btn">
+        Cart <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <div class="hero-sub">✦ Curated Premium Selection</div>
+      <h1>Elevate Your <span>Everyday</span> Living</h1>
+      <p class="hero-desc">Discover our curated collection of premium tech, lifestyle, and wellness products.</p>
+      <button class="btn-gold">Explore Collection</button>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-card">
+        <img width="200" height="200" src="download (1).jfif" alt="">
+        <div class="hero-card-name">VoltBuds Pro</div>
+        <div class="hero-card-price">$89</div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-icon"><img width="200" height="200" src="download (2).jfif" alt=""></div>
+        <div class="hero-card-name">PulseTrack Watch</div>
+        <div class="hero-card-price">$149</div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-icon"><img width="200" height="200" src="download (3).jfif" alt=""></div>
+        <div class="hero-card-name">AirGlow Lamp</div>
+        <div class="hero-card-price">$65</div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-icon"><img width="200" height="200" src="download (4).jfif" alt=""></div>
+        <div class="hero-card-name">MiniCool Air</div>
+        <div class="hero-card-price">$55</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COLLECTIONS -->
+  <div id="collections" class="section">
+    <div class="section-header">
+      <div>
+        <div class="section-label">✦ Premium Curation</div>
+        <div class="section-title">Our Collections</div>
+        <div class="divider"></div>
+      </div>
+    </div>
+
+    <div class="cat-tabs">
+      <button class="cat-tab active">All Products</button>
+      <button class="cat-tab">Tech</button>
+      <button class="cat-tab">Daily Use</button>
+      <button class="cat-tab">Fitness</button>
+      <button class="cat-tab">Trending</button>
+    </div>
+
+    <div class="product-grid"></div>
+  </div>
+
+  <footer>
+    <div class="footer-logo">LUXE MART</div>
+    <div class="footer-text">© 2025 Luxe Mart · Premium E-Commerce</div>
+  </footer>
+</div>
+
+<!-- PRODUCT DETAIL -->
+<div class="page" id="page-detail">
+  <nav>
+    <div class="nav-logo">LUXE MART</div>
+    <div class="nav-links"></div>
+    <div class="nav-right">
+      <div id="nav-user-area-detail"></div>
+      <button class="cart-btn">Cart <span class="cart-count">0</span></button>
+    </div>
+  </nav>
+  <div id="detail-content" class="detail-layout"></div>
+</div>
+
+<!-- CART -->
+<div class="page" id="page-cart">
+  <nav>
+    <div class="nav-logo">LUXE MART</div>
+    <div class="nav-links"></div>
+    <div class="nav-right">
+      <div id="nav-user-area-cart"></div>
+      <button class="auth-btn">← Continue Shopping</button>
+    </div>
+  </nav>
+
+  <div class="cart-layout">
+    <div>
+      <div class="section-title">Shopping Cart</div>
+      <div id="cart-items-list"></div>
+    </div>
+
+    <div class="order-summary">
+      <div class="summary-title">Order Summary</div>
+      <div id="summary-items"></div>
+      <div class="summary-total">
+        <span>Total</span>
+        <span>$0</span>
+      </div>
+      <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- ADMIN -->
+<div class="page" id="page-admin">
+  <div class="admin-layout">
+    <div class="admin-sidebar">
+      <div class="admin-logo">LUXE MART</div>
+    </div>
+
+    <div class="admin-content">
+      <div class="admin-title">Dashboard</div>
+
+      <div class="stats-grid">
+        <div class="stat-card">Products</div>
+        <div class="stat-card">Orders</div>
+        <div class="stat-card">Revenue</div>
+        <div class="stat-card">Members</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script src="index.js" type="module"></script>
+<script src="./sign.js" type="module"></script>
+<!-- <script src="./login.js" type="module"></script> -->
+
+</body>
+</html>
